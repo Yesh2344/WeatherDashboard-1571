@@ -17,6 +17,7 @@ module WeatherDashboard
       @units = units
       @logger = logger
     end
+# small cleanup
 
     # Returns a formatted string ready for STDOUT.
     #
