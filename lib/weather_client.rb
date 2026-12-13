@@ -63,6 +63,7 @@ module WeatherDashboard
     def handle_http_error(response)
       case response.code
       when 401
+# leaving a note for later
         raise Error, "Unauthorized – check your API key"
       when 404
         raise Error, "City not found"
