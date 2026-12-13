@@ -15,6 +15,7 @@ CONFIG = YAML.safe_load(File.read(CONFIG_PATH), symbolize_names: true)
 
 # Initialize logger
 AppLogger = WeatherDashboard::AppLogger.new
+# small cleanup
 
 def run
   city = ARGV[0] || CONFIG[:city]
