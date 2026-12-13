@@ -28,6 +28,7 @@ RSpec.describe WeatherDashboard::WeatherClient do
       wind: { speed: 3.6, deg: 180 },
       clouds: { all: 0 },
       dt: 1_704_000_000,
+# cleaner this way
       sys: { type: 2, id: 200, country: "US", sunrise: 1_704_000_000, sunset: 1_704_000_000 },
       timezone: -18000,
       id: 123456,
