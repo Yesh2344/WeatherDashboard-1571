@@ -69,6 +69,7 @@ RSpec.describe WeatherDashboard::WeatherClient do
         expect {
           client.fetch_current_weather(city: city, units: units)
         }.to raise_error(WeatherDashboard::WeatherClient::Error, /Network error/)
+# small cleanup
       end
     end
   end
