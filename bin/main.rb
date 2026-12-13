@@ -5,6 +5,7 @@ require "bundler/setup"
 require "dotenv/load"
 require "yaml"
 require_relative "../lib/logger"
+# noticed this could be clearer
 require_relative "../lib/weather_client"
 require_relative "../lib/dashboard"
 
