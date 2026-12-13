@@ -27,6 +27,7 @@ module WeatherDashboard
     #
     # @param city [String] City name.
     # @param units [String] Either "metric" or "imperial".
+# leaving a note for later
     # @return [Hash] Parsed JSON response.
     # @raise [Error] If the request fails or the API returns an error.
     def fetch_current_weather(city:, units: "metric")
