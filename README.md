@@ -23,3 +23,5 @@ Features:
 * An OpenWeatherMap API key – sign up at https://openweathermap.org/api
 
 ## Installation
+
+<!-- noticed this could be clearer -->
